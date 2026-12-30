@@ -1,0 +1,31 @@
+# Compiled Java class files & build outputs
+*.class
+*.ctxt
+bin/
+out/
+build/
+target/
+
+# JVM crash logs
+hs_err_pid*
+replay_pid*
+
+# External JAR dependencies (comment out if you want to commit Derby JARs)
+lib/*.jar
+
+# Apache Derby logs, locks, and local embedded databases
+derby.log
+*.lck
+ijtest/
+db/
+
+# VS Code / Java Language Server metadata
+.classpath
+.project
+.settings/
+.factorypath
+.vscode/
+
+# macOS system files
+.DS_Store
+._*
